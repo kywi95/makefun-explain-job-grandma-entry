@@ -14,6 +14,7 @@ ENTRY = (
 
 assert len(ENTRY) <= 120, len(ENTRY)
 assert len(ENTRY.split()) <= 20, len(ENTRY.split())
+assert ENTRY == ENTRY.strip() and "\n" not in ENTRY
 
 
 def main() -> None:
@@ -26,3 +27,4 @@ if __name__ == "__main__":
     main()
 # Grandma-friendly words only, exactly within both caps.
 # The glowing box keeps it specific without jargon.
+# Revised: single-line guard added, entry text unchanged.
